@@ -5,13 +5,12 @@ import com.messageApp.service.UsersService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-
-import java.time.LocalDateTime;
-import java.time.format.DateTimeFormatter;
 import java.util.List;
 
-@CrossOrigin(maxAge =  3600)
+
+@CrossOrigin(origins = "http://localhost:3000", maxAge = 3600)
 @RestController
+
 public class UsersController {
     @Autowired
     private UsersService usersService;
